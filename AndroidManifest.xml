@@ -1,0 +1,32 @@
+# এই XML কনফিগারেশনটি আপনার Android অ্যাপের প্রয়োজনীয় সব পারমিশন এবং থিম ম্যানেজ করবে
+
+manifest_content = """
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.yttomp3">
+
+    <!-- ইন্টারনেট পারমিশন (গান ডাউনলোড এবং অনলাইন স্ট্রিম করার জন্য) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <!-- অডিও মডিফাই পারমিশন (Bass Boost এবং Virtualizer ইফেক্ট ব্যবহারের জন্য অত্যন্ত জরুরি) -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <application
+        android:allowBackup="true"
+        android:label="BeatFlow Premium"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+"""
+print("AndroidManifest.xml কনফিগারেশন কোড জেনারেট করা হয়েছে!")
