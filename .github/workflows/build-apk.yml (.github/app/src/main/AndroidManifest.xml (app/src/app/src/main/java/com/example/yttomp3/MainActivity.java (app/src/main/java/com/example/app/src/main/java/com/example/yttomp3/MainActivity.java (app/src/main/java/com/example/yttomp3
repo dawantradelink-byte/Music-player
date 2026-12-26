@@ -1,0 +1,15 @@
+#### ফাইল ৬: `app/src/main/java/com/example/yttomp3/MainActivity.java` (`app/src/main/java/com/example/yttomp3/` ফোল্ডারে তৈরি করো)
+```java
+package com.example.yttomp3;
+
+import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // এটি অ্যাপের মূল উইন্ডো চালু করবে
+    }
+}
+```
