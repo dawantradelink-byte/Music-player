@@ -1,0 +1,5 @@
+#### ফাইল ২: `settings.gradle` (রুট ফোল্ডারে তৈরি করো)
+```groovy
+include ':app'
+rootProject.name = "YTtoMP3Downloader"
+```
